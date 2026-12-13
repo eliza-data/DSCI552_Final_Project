@@ -1,0 +1,25 @@
+# Python version: 3.12.16
+
+# Deep learning
+tensorflow==2.16.2
+keras==3.3.3
+
+# Numerical computing and data processing
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+
+# Machine learning
+scikit-learn==1.10.0
+
+# Image processing
+Pillow==13.0.0
+
+# Visualization
+matplotlib==3.11.2
+
+# Jupyter notebook support
+ipykernel==7.4.0
+
+# Apple Silicon GPU acceleration (optional; Mac M1/M2/M3/M4)
+tensorflow-metal==1.2.0; platform_system == "Darwin" and platform_machine == "arm64"
