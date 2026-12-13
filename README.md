@@ -1,8 +1,8 @@
-## DSCI 552 – Machine Learning for Data Science: Final Project
+DSCI 552 – Machine Learning for Data Science: Final Project
 
 [View Final Project Assignment PDF]: (https://github.com/eliza-data/DSCI552_Final_Project/blob/main/Final%20Project.pdf)
 
-## Environment Requirements
+Environment Requirements
 
 This project was developed and tested using Visual Studio Code and a Python virtual environment.
 
@@ -19,7 +19,7 @@ The tested environment used:
 
 Python 3.12 is recommended to maintain compatibility with the tested TensorFlow environment.
 
-## Installation
+Installation
 
 1. Install Python 3.12.
 2. Create and activate a virtual environment:
@@ -50,13 +50,13 @@ Python 3.12 is recommended to maintain compatibility with the tested TensorFlow 
 
 5. Open the notebook in VS Code or Jupyter and select the Python 3.12 kernel.
 
-## Hardware Notes
+Hardware Notes
 
 For supported Apple Silicon systems, the requirements file includes `tensorflow-metal` for optional GPU acceleration.
 
 The notebook can also run on other systems, although GPU support may require additional setup. GPU availability and acceleration depend on the operating system and hardware.
 
-## Dataset
+Dataset
 
 The notebook expects the image dataset to be organized into training and testing directories, with separate subdirectories for each of the seven scene classes.
 
