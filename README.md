@@ -1,4 +1,4 @@
-DSCI 552 – Machine Learning for Data Science: Final Project
+## DSCI 552 – Machine Learning for Data Science: Final Project
 
 [View Final Project Assignment PDF]: ()
 
@@ -35,26 +35,26 @@ Python 3.12 is recommended to maintain compatibility with the tested TensorFlow 
    tensorflow312\Scripts\activate
    ```
 
-3. Install the project dependencies:
+3. Install the the required packages:
 
    ```bash
    python -m pip install --upgrade pip
    pip install -r requirements.txt
    ```
 
-4. Register the environment as a Jupyter kernel:
+4. Add the virtual environment as a Jupyter kernel:
 
    ```bash
    python -m ipykernel install --user --name tensorflow312
    ```
 
-5. Open the notebook in VS Code or Jupyter and select the corresponding Python 3.12 kernel.
+5. Open the notebook in VS Code or Jupyter and select the Python 3.12 kernel.
 
-## Hardware Compatibility
+## Hardware Notes
 
 For supported Apple Silicon systems, the requirements file includes `tensorflow-metal` for optional GPU acceleration.
 
-Other systems can run the notebook using CPU execution or an appropriately configured TensorFlow environment. GPU availability and acceleration depend on the operating system and hardware.
+The notebook can also run on other systems, although GPU support may require additional setup. GPU availability and acceleration depend on the operating system and hardware.
 
 ## Dataset
 
