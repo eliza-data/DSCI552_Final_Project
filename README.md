@@ -1,4 +1,4 @@
-# DSCI 552 – Machine Learning for Data Science: Final Project
+DSCI 552 – Machine Learning for Data Science: Final Project
 
 [View Final Project Assignment PDF]: ()
 
