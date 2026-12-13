@@ -1,6 +1,6 @@
 DSCI 552 – Machine Learning for Data Science: Final Project
 
-## [View Final Project Assignment PDF]: (https://github.com/eliza-data/DSCI552_Final_Project/blob/main/Final%20Project.pdf)
+[View Final Project Assignment PDF]: (https://github.com/eliza-data/DSCI552_Final_Project/blob/main/Final%20Project.pdf)
 
 Environment Requirements
 
